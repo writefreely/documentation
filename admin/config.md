@@ -74,6 +74,7 @@ These fields can always be set, but only apply to **multi-user** instances.
 | `private` | When enabled, all blogs and posts will only be readable by other authenticated users on the instance. | false |
 | `landing` | The default landing route for an unauthenticated user | /login |
 | `open_registration` | Whether or not anyone can register via the landing page | true |
+| `require_email` | Whether or not new users must give an email address to sign up. If [email](#email) is configured, they must also confirm it before they can publish. | true |
 | `open_deletion` | Whether or not users can delete their account on their own (via web UI) | true |
 | `max_blogs` | Maximum number of blogs a single user can create under one account | 5 |
 | `local_timeline` | Whether or not the instance reader (and the _Public_ option on blogs) is enabled | true |
