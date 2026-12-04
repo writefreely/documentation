@@ -20,3 +20,5 @@ When you're completely done working, you can run `docker-compose down` to destro
 ## Using Docker for Production
 
 WriteFreely doesn't yet provide an official Docker pathway to production. We're working on it, though!
+
+[Deploy WriteFreely on Weeny Cloud](https://weeny.cloud/deploy/writefreely) provisions an instance with a private HTTPS route and persistent SQLite storage for a single-author instance. The [deployment guide](https://weeny.cloud/recipes/writefreely) covers first sign-in and backups. Weeny Cloud maintains this deployment option.
